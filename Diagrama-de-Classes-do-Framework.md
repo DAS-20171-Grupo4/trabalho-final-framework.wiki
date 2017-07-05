@@ -1,2 +1,2 @@
 Nesta seção, encontra - se o Diagrama de Classes do Framework desenvolvido.
-![diagramaClasse](http://imgur.com/UuTaoYV.png)
+![diagramaClasseFrame](http://imgur.com/WWISWw6.png)
