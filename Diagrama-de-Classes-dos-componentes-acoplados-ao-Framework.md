@@ -1,2 +1,2 @@
 Nesta seção, encontra - se o Diagrama de Classes dos componentes que foram acoplados ao Framework desenvolvido.
-![diagramaClasse](http://imgur.com/V22gMPr.png)
+![diagramaClasse](http://imgur.com/wxCi3oW.png)
