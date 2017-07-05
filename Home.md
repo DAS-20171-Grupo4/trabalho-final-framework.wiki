@@ -28,4 +28,8 @@ Páginas da wiki:
 
 > [Implementação](Implementação)
 
+>> [Diagrama de Classes do Framework](Diagrama-de-Classes-do-Framework)
+
+>> [Diagrama de Classes dos Componentes acoplados ao Framework](Diagrama-de-Classes-dos-componentes-acoplados-ao-Framework)
+
 > [Conclusão](Conclusão) 
