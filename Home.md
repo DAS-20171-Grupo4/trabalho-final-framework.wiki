@@ -11,4 +11,21 @@ Membros do grupo:
 * Matheus Miranda
 * Victor Navarro 
 
-> [Sobre o trabalho](Sobre-o-trabalho)
+***
+## Apresentação
+
+A partir dos conceitos estudados na disciplina, foi evidenciada uma situação problema em que havia a necessidade de desenvolver vários sistemas similares no domínio de alocação de recursos, já que era uma carência do cliente. Como solução foi proposta a criação de um framework para sistemas de alocação de recursos. 
+
+O framework consiste de uma parte central, que trata da alocação dos diversos tipos de recursos que uma empresa/organização disponibiliza. Além de duas partes auxiliares: uma responsável pelo cadastro de solicitantes dos recursos e a outra pelo cadastro dos recursos que serão disponibilizados.
+
+As informações necessárias para o entendimento do funcionamento do framework, bem como sua arquitetura são demonstradas nas páginas abaixo.
+
+
+Páginas da wiki:
+> [Objetivos do trabalho](Objetivos-do-trabalho)
+
+> [Cenário](Cenário)
+
+> [Implementação](Implementação)
+
+> [Conclusão](Conclusão) 
