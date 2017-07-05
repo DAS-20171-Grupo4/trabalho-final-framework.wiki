@@ -14,7 +14,7 @@ Membros do grupo:
 ***
 ## Apresentação
 
-A partir dos conceitos estudados na disciplina, foi evidenciada uma situação problema em que havia a necessidade de desenvolver vários sistemas similares no domínio de alocação de recursos, já que era uma carência do cliente. Como solução foi proposta a criação de um framework para sistemas de alocação de recursos. 
+A partir dos conceitos estudados na disciplina, foi evidenciada uma situação problema em que era necessário desenvolver vários sistemas similares no domínio de alocação de recursos, já que se tratava de uma necessidade do cliente. Como solução foi proposta a criação de um framework para sistemas de alocação de recursos. 
 
 O framework consiste de uma parte central, que trata da alocação dos diversos tipos de recursos que uma empresa/organização disponibiliza. Além de duas partes auxiliares: uma responsável pelo cadastro de solicitantes dos recursos e a outra pelo cadastro dos recursos que serão disponibilizados.
 
