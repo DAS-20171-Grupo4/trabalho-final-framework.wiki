@@ -16,7 +16,7 @@ Cobrir todos os assuntos relacionados ao tema Frameworks e Componentes, incluind
 
 Um framework para alocação de recursos deve ser desenvolvido por um grupo de estudantes como um protótipo de desenvolvimento. A meta para esse projeto é desenvolver um framework para sistemas de alocação de recursos, já que o cliente dos alunos identificou a necessidade de desenvolver vários sistemas similares nesse domínio. O framework consiste de uma parte central e duas partes auxiliares. A parte central é responsável pela alocação dos diversos tipos de recursos que uma empresa/organização disponibiliza. Tais recursos podem ser os mais diversos possíveis, tais como salas, auditórios, projetores, multimídia, computadores, microfones, veículos, etc... As outras partes são responsáveis respectivamente pelo cadastro de solicitantes dos recursos e pelo cadastro dos recursos que serão disponibilizados.
 
-**Informações adicionais sobre esse cenário:**
+**Informações adicionais:**
 
 
 * Para o cadastro de usuários deverão ser implementadas as funcionalidades básicas de um cadastro (CRUD). No entanto, é necessário que haja uma diferenciação entre os tipos de usuários que podem ser cadastrados no sistema. Os tipos de usuários deverão ser definidos pela própria organização, sendo que os atributos dos tipos de usuários deverão ser definidos pela própria organização. Sabe-se ainda que os atributos que são comuns a todo tipo de usuário são nome e matrícula funcional.
